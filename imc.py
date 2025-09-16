@@ -1,7 +1,7 @@
 listGeral = []
-y = 0
+y = True
 
-while y == 0:
+while y:
 
     nome = input('Qual é o seu nome?').upper()         
     idade = input('Qual é a sua idade? ')              
@@ -11,9 +11,7 @@ while y == 0:
 
     listGeral.append([nome, idade, peso, altura, imc])
 
-    x = input('Deseja continuar respondendo? (s/n)').upper()
-    if x == 'N':
-        y = 1
+    y = input('Deseja continuar respondendo? (s/n)').upper() == 'S' #compara o imput com 'S', True y = True, se False y = False e o loop termina!
 
 for item in listGeral:
 
